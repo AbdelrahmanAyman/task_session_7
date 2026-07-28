@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Ali Amr",
+    "subject": "Math",
+    "grade": 95
+  },
+  {
+    "id": 2,
+    "name": "AHmed Mohamed",
+    "subject": "Physics",
+    "grade": 88
+  },
+  {
+    "id": 3,
+    "name": "Mohamed Ahmed",
+    "subject": "English",
+    "grade": 79
+  },
+  {
+    "id": 4,
+    "name": "Amr Ali",
+    "subject": "French",
+    "grade": 100
+  }
+]
